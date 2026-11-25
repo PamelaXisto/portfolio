@@ -27,6 +27,16 @@ window.PROJECTS = [
     links: []
   },
   {
+    title: "Copa 2026 — Chaveamento",
+    kind: "pro",
+    org: "Jovem Pan",
+    img: "assets/img/copa-chaveamento.jpg",
+    alt: "Chaveamento do mata-mata da Copa de 2026 com bandeiras, datas e horários até a final",
+    desc: "Chaveamento do mata-mata da Copa do Mundo de 2026 para a tela da Jovem Pan: confrontos dos dois lados da chave, com bandeiras, siglas, datas e horários de cada jogo até a final e a disputa de 3º lugar. Fiquei responsável pelo front-end.",
+    tags: ["HTML", "CSS", "Front-end"],
+    links: []
+  },
+  {
     title: "Cotações do mercado",
     kind: "pro",
     org: "Jovem Pan",
@@ -44,6 +54,26 @@ window.PROJECTS = [
     alt: "Script Node.js que baixa fotos de candidatos por cargo e UF",
     desc: "Automação que consulta a API da Mix Art e baixa em lote as fotos oficiais de presidente, governador e senador nas 27 UFs, salvando cada arquivo pelo número de urna na biblioteca da redação.",
     tags: ["Node.js", "Axios", "Automação"],
+    links: []
+  },
+  {
+    title: "Chat JP — Eleições (redação)",
+    kind: "pro",
+    org: "Jovem Pan",
+    img: "assets/img/chat-redacao.jpg",
+    alt: "Formulário Nova Mensagem do Chat JP, com nome do jornalista, foto vinculada, mensagem e imagem",
+    desc: "Formulário usado pelos jornalistas nas ruas durante as eleições. Eles escolhem o nome, a foto já vem vinculada, e enviam mensagens e fotos de escolas e filas de votação para o jornal da Jovem Pan. Fiquei responsável pelo front-end.",
+    tags: ["HTML", "CSS", "Front-end", "Mobile first"],
+    links: []
+  },
+  {
+    title: "Chat JP — Eleições (público)",
+    kind: "pro",
+    org: "Jovem Pan",
+    img: "assets/img/chat-publico.jpg",
+    alt: "Formulário Participe! do Chat JP, com nome, foto de perfil, mensagem e envio de foto ou vídeo",
+    desc: "Formulário aberto ao público durante as eleições: o eleitor envia sua opinião, foto de perfil e foto ou vídeo de até 30 s dos acontecimentos para aparecer na tela da Jovem Pan. Fiquei responsável pelo front-end.",
+    tags: ["HTML", "CSS", "Front-end", "Mobile first"],
     links: []
   },
   {
