@@ -110,7 +110,7 @@ window.PROJECTS = [
     img: "assets/img/estoque.jpg",
     alt: "Tabela de produtos com entrada e saída de estoque",
     desc: "Controle de produtos com quantidade mínima, entrada e saída de estoque e edição de registros.",
-    tags: ["Java", "Spring Boot", "MySQL"],
+    tags: ["Python", "Flask", "MySQL"],
     links: [{ label: "Código no GitHub", url: "https://github.com/PamelaXisto/SISTEMA_DE_ESTOQUE_CRUD" }]
   },
   {
