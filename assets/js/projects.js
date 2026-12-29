@@ -17,6 +17,16 @@ window.PROJECTS = [
     links: [{ label: "Ver no ar", url: "https://jovempan.com.br/colunistas/" }]
   },
   {
+    title: "Retrospectiva 2026",
+    kind: "pro",
+    org: "Jovem Pan",
+    img: "assets/img/retrospectiva.jpg",
+    alt: "Bloco Retrospectiva 2026 na home da Jovem Pan, com uma matéria de política em destaque e outras duas, de mundo e esporte",
+    desc: "Bloco Gutenberg em PHP para a home da Jovem Pan, com as matérias da retrospectiva do ano: uma em destaque e as demais em lista, em layout responsivo.",
+    tags: ["PHP", "WordPress", "Gutenberg", "HTML/CSS"],
+    links: [{ label: "Ver no ar", url: "https://jovempan.com.br/" }]
+  },
+  {
     title: "Copa — Estatísticas de jogadores",
     kind: "pro",
     org: "Jovem Pan",
